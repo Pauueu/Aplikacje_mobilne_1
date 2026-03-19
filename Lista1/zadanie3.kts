@@ -1,3 +1,5 @@
+// Funkcja drukuje trójką paskala
+
 fun printPascal(height: Int){
 
     var n = 1

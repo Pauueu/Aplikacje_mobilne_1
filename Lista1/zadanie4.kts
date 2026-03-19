@@ -1,3 +1,4 @@
+// Program, który sprawdzi czy podana liczba jest liczbą doskonałą, obfitą lub niedomiarową, na podstawie jej sumy alikwotowej.
 
 fun isPerfect(n: Int){
     var sum = 0

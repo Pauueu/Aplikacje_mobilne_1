@@ -1,4 +1,6 @@
-fun isPalindrome(word: String){
+//  sprawdza, czy podane przez użytkownika słowo jest palindromem
+
+fun isPalindrome(word: String): Boolean{
     val len = word.length
 
     var pal = false
@@ -14,8 +16,8 @@ fun isPalindrome(word: String){
         }
     }
 
-    println(pal)
+    return(pal)
 }
 
 val word = "abba"
-isPalindrome(word)
+println(isPalindrome(word))

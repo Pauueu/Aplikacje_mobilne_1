@@ -1,19 +1,27 @@
+//  Jeżeli liczba jest podzielna przez:
+//  3 - funkcja drukuje "trzy"
+//  5 - funkcja drukuje "piec"
+//  3 i 5 - funkcja drukuje "trzypiec"
+//  W każdym innym przypadku funkcja drukuje wartość liczbową
 
-fun foo(num: Int) {
+
+fun foo(num: Int): String {
     if (num % 3 == 0 && num % 5 == 0){
-        println("trzypiec")
+        return("trzypiec")
     }
 
     else if (num % 3 == 0){
-        println("trzy")
+        return("trzy")
     }
 
     else if (num % 5 == 0){
-        println("piec")
+        return("piec")
     }
+
+    return(num.toString())
 }
 
 val num: Int = 15
 
-foo(num)
+println(foo(num))
 
