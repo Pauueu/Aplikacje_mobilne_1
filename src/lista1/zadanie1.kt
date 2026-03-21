@@ -1,8 +1,11 @@
-//  Jeżeli liczba jest podzielna przez:
-//  3 - funkcja drukuje "trzy"
-//  5 - funkcja drukuje "piec"
-//  3 i 5 - funkcja drukuje "trzypiec"
-//  W każdym innym przypadku funkcja drukuje wartość liczbową
+package lista1
+
+fun main() {
+    //  Jeżeli liczba jest podzielna przez:
+    //  3 - funkcja drukuje "trzy"
+    //  5 - funkcja drukuje "piec"
+    //  3 i 5 - funkcja drukuje "trzypiec"
+    //  W każdym innym przypadku funkcja drukuje wartość liczbową
 
 
 fun foo(num: Int): String {
@@ -25,3 +28,5 @@ val num: Int = 15
 
 println(foo(num))
 
+
+}
