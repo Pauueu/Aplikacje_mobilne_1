@@ -1,28 +1,24 @@
 package lista2
 
+// Zwraca elementy listy poza pierwszym
+val <T> List<T>.tail: List<T>
+    get() {
+        val listCopy = this.toMutableList()
+        listCopy.removeFirst()
+
+        return listCopy
+    }
+
+// Zwraca pierwszy element listy
+val <T> List<T>.head: T
+    get() {
+        return this.first()
+    }
+
 fun main() {
+    val list = listOf<Int>(1, 2, 3, 4, 5)
 
-    // Funkcja zwracająca eszystkie elementy listy poza pierwszym
-    fun <T> tail(l: List<T> ): List<T>{
-        var newList = emptyList<T>()
+    println("Tail: " + list.tail)
+    println("Head: " + list.head)
 
-        for (i in 0..<l.size) {
-            if(i == 0) {
-                continue
-            }
-
-            newList += l[i]
-        }
-
-        return newList
-    }
-
-    // Funkcja pierwszy element listy
-    fun <T> head(l: List<T> ): T{
-        return l[0]
-    }
-
-    val list = listOf(1, 2, 3)
-    println(tail(list))
-    println(head(list))
 }

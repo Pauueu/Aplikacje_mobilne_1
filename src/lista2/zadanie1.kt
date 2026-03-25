@@ -10,42 +10,31 @@ fun main() {
     )
 
     fun buildProfile(input: UserInput?, logs: MutableList<String>): UserProfile? {
-        if (input == null) {
-            logs.add("Input is null")
+        // Run
+        input ?: logs.run {
+            add("Input is null")
             return null
         }
 
-        if (input.name == null) {
-            logs.add("Name is null")
-            return null
-        }
-        val name = input.name.trim()
+        val name = input.name?.trim() ?: return null.also { logs.add("Name is null") }
+
         if (name.length < 3) {
-            logs.add("Name too short")
-            return null
+            return null.also { logs.add("Name too short") }
         }
 
-        if (input.email == null) {
-            logs.add("Email is null")
-            return null
-        }
-        val email = input.email.trim().lowercase()
-        if (!email.contains("@")) {
-            logs.add("Invalid email")
-            return null
-        }
 
-        if (input.age == null) {
-            logs.add("Age is null")
-            return null
-        }
 
-        val age = input.age.toIntOrNull()
-        if (age == null) {
-            logs.add("Age is not a number")
-            return null
-        }
+        val email = input.email?.trim()?.lowercase()?.let {
+            if (!it.contains("@")) {
+                return null.also { logs.add("Invalid email") }
+            }
 
+            it
+        } ?:  return null.also { logs.add("Invalid is null")  }
+
+        val age  = input.age?.let {
+            it.toIntOrNull() ?: return null.also { logs.add("Age is not a number") }
+        } ?: return null.also { logs.add("Age is null") }
 
         val profile = UserProfile().apply {
             this.name = name
