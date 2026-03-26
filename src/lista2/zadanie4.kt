@@ -20,4 +20,6 @@ fun main() {
             return "NIEPARZYSTA"
         }
     }
+
+
 }

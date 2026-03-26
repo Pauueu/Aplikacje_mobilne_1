@@ -17,4 +17,5 @@ fun main() {
 
     println(isSorted(listOf(1, 2, 3, 4), {i: Int, j: Int -> i < j}))
     println(isSorted(listOf(1, 5, 3, 4), {i: Int, j: Int -> i < j}))
+    println(isSorted(listOf("ahyyhh", "bkjn", "cnn", "duu"), {i: String, j: String -> i.first() < j.first()}))
 }

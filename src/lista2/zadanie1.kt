@@ -47,9 +47,11 @@ fun main() {
         return profile
     }
 
-    val userInput = UserInput("Paweł", "email@email.pl", "2")
+    val userInput1 = UserInput("P", "email@email.pl", "2")
 
-    var profile = buildProfile(userInput, mutableListOf<String>())
 
-    println(profile?.name)
+
+    var profile = buildProfile(userInput1, mutableListOf<String>())
+
+    println(profile)
 }
